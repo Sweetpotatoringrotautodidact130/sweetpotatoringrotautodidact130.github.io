@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>try{var s=localStorage.getItem("color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch(_){}</script>
+  <title>Anariel (@byackee) — muxbay, Homey Pro Apps &amp; Open Source</title>
+  <meta name="description" content="Open-source project hub by Anariel (@byackee): muxbay multi-agent cockpit (npx muxbay@latest), Homey Pro SNMP & smart thermostat apps, Flutter AI Handbook, and support links." />
+  <meta name="author" content="Anariel (@byackee)" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="tssCatWyGyWst-hEQanqKMArtcJTNwky98yiL_Hg1q0" />
+  <link rel="canonical" href="https://byackee.github.io/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="byackee" />
+  <meta property="og:title" content="Anariel (@byackee) — Open Source &amp; Smart Home Hub" />
+  <meta property="og:description" content="muxbay multi-agent cockpit, Homey Pro apps, Flutter AI &amp; community links." />
+  <meta property="og:url" content="https://byackee.github.io/" />
+  <meta property="og:image" content="https://byackee.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anariel (@byackee) — Open Source Hub" />
+  <meta name="twitter:description" content="muxbay (npx muxbay@latest), Homey Pro apps, Flutter AI &amp; links." />
+  <meta name="twitter:image" content="https://byackee.github.io/og-image.png" />
+
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/4707496?v=4" />
+  <link rel="stylesheet" href="style.css?v=1" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://byackee.github.io/#profile",
+        "url": "https://byackee.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Anariel",
+          "alternateName": "byackee",
+          "url": "https://github.com/byackee",
+          "image": "https://avatars.githubusercontent.com/u/4707496?v=4",
+          "sameAs": [
+            "https://github.com/byackee",
+            "https://www.npmjs.com/~byackee",
+            "https://linktr.ee/byackee",
+            "https://buymeacoffee.com/byackee"
+          ]
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Featured Open-Source Projects by @byackee",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "muxbay", "url": "https://byackee.github.io/muxbay/" },
+          { "@type": "ListItem", "position": 2, "name": "Network Devices (Homey Pro)", "url": "https://homey.app/a/com.dataweavelabs.netdevices/" },
+          { "@type": "ListItem", "position": 3, "name": "Adaptive Thermostat (homey-vtherm)", "url": "https://github.com/byackee/homey-vtherm" },
+          { "@type": "ListItem", "position": 4, "name": "Power Estimator (homey-powerest)", "url": "https://github.com/byackee/homey-powerest" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="shell">
+    <header class="utility-bar">
+      <div class="status-pill">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Open Source · Self-Hosted</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="ctrl-btn" id="langToggle" aria-label="Switch language">
+          <span id="langLabel">FR</span>
+        </button>
+        <button type="button" class="ctrl-btn theme-btn" id="themeToggle" aria-label="Toggle color theme">
+          <span class="theme-opt theme-light-opt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2m-15.07 7.07 1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <span class="sr-only">Switch to light mode</span>
+          </span>
+          <span class="theme-opt theme-dark-opt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="sr-only">Switch to dark mode</span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Profile Hero -->
+      <section class="hero" aria-label="Profile">
+        <div class="avatar-ring">
+          <img
+            src="https://avatars.githubusercontent.com/u/4707496?v=4"
+            alt="Anariel (@byackee)"
+            width="96"
+            height="96"
+            fetchpriority="high"
+          />
+        </div>
+        <h1>Anariel</h1>
+        <p class="handle">@byackee</p>
+        <p class="bio" data-i18n="bio">
+          Builder · AI Agent Tooling (<strong>muxbay</strong>) &amp; Smart Home Apps (Homey Pro / MQTT)
+        </p>
+
+        <nav class="social-row" aria-label="Social and package links">
+          <a href="https://github.com/byackee" class="social-chip" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.npmjs.com/~byackee" class="social-chip" target="_blank" rel="noopener">
+            📦 npm
+          </a>
+          <a href="https://buymeacoffee.com/byackee" class="social-chip accent" target="_blank" rel="noopener">
+            ☕ Buy Me a Coffee
+          </a>
+          <a href="https://linktr.ee/byackee" class="social-chip" target="_blank" rel="noopener">
+            🔗 Linktree
+          </a>
+        </nav>
+      </section>
+
+      <!-- Featured Flagship: muxbay -->
+      <section class="group" aria-labelledby="sec-featured">
+        <div class="group-head">
+          <h2 id="sec-featured" data-i18n="featuredTitle">🚀 Featured Project</h2>
+          <span class="tag">MIT · v0.4.5</span>
+        </div>
+
+        <article class="featured-card">
+          <div class="feat-top">
+            <div class="feat-brand">
+              <span class="feat-icon" aria-hidden="true">&gt;_</span>
+              <div>
+                <h3>muxbay</h3>
+                <p data-i18n="muxbaySub">Multi-Agent Cockpit · Claude · Codex · Gemini (agy) · Pi</p>
+              </div>
+            </div>
+            <span class="live-badge" data-i18n="featuredBadge">Live</span>
+          </div>
+
+          <p class="feat-desc" data-i18n="muxbayDesc">
+            Manage parallel AI coding sessions in isolated Git worktrees &amp; persistent tmux from your browser or mobile PWA — with live timelines, PR creation, custom CLI profiles, and Web Push.
+          </p>
+
+          <button type="button" class="npx-copy" id="copyNpx" data-cmd="npx muxbay@latest" aria-label="Copy npx muxbay@latest">
+            <span class="prompt">$</span>
+            <code>npx muxbay@latest</code>
+            <span class="copy-state" id="copyState" data-i18n="copyIdle">Copy</span>
+          </button>
+
+          <div class="feat-links">
+            <a href="https://byackee.github.io/muxbay/" class="btn-primary" target="_blank" rel="noopener">
+              <span data-i18n="btnShowcase">🌐 Showcase &amp; Docs</span>
+            </a>
+            <a href="https://github.com/byackee/muxbay" class="btn-secondary" target="_blank" rel="noopener">
+              <span data-i18n="btnGithub">⭐ GitHub Repo</span>
+            </a>
+            <a href="https://www.npmjs.com/package/muxbay" class="btn-secondary" target="_blank" rel="noopener">
+              <span>📦 npm</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- AI & Mobile Dev -->
+      <section class="group" aria-labelledby="sec-ai">
+        <div class="group-head">
+          <h2 id="sec-ai" data-i18n="aiTitle">🤖 AI &amp; Developer Tools</h2>
+        </div>
+
+        <div class="link-stack">
+          <a href="https://github.com/byackee/flutter-ai-book" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">📱</span>
+            <span class="lc-main">
+              <strong>Flutter AI Handbook</strong>
+              <span data-i18n="flutterDesc">Build AI-Powered Flutter Apps — complete developer handbook source code</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Homey Pro & Smart Home -->
+      <section class="group" aria-labelledby="sec-homey">
+        <div class="group-head">
+          <h2 id="sec-homey" data-i18n="homeyTitle">🏠 Homey Pro &amp; Smart Home</h2>
+          <span class="tag">IoT · SNMP · MQTT</span>
+        </div>
+
+        <div class="link-grid">
+          <a href="https://homey.app/a/com.dataweavelabs.netdevices/" class="link-card is-highlight" target="_blank" rel="noopener">
+            <span class="lc-icon">🔌</span>
+            <span class="lc-main">
+              <strong>Network Devices (SNMP)</strong>
+              <span data-i18n="netdevDesc">Monitor UPS, NAS &amp; switch ports on Homey App Store</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/byackee/homey-vtherm" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">🌡️</span>
+            <span class="lc-main">
+              <strong>Adaptive Thermostat</strong>
+              <span data-i18n="vthermDesc">Proportional Versatile Thermostat algorithms for Homey Pro</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/byackee/homey-powerest" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">⚡</span>
+            <span class="lc-main">
+              <strong>Power Estimator</strong>
+              <span data-i18n="powerestDesc">Virtual power &amp; energy estimation from PowerCalc profiles</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/byackee/homey-netprinter" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">🖨️</span>
+            <span class="lc-main">
+              <strong>Network Printer SNMP</strong>
+              <span data-i18n="printerDesc">Ink, toner &amp; printer status driver for every brand</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/byackee/homey-scrypted" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">📷</span>
+            <span class="lc-main">
+              <strong>Scrypted Cameras</strong>
+              <span data-i18n="scryptedDesc">Bring Scrypted live video, snapshots &amp; object detection to Homey</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://github.com/byackee/Presearch_API_to_MQTT" class="link-card" target="_blank" rel="noopener">
+            <span class="lc-icon">📡</span>
+            <span class="lc-main">
+              <strong>Node APIs → MQTT</strong>
+              <span data-i18n="mqttDesc">Presearch &amp; Flux node telemetry bridges with Home Assistant discovery</span>
+            </span>
+            <span class="lc-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Support -->
+      <section class="group" aria-labelledby="sec-support">
+        <div class="group-head">
+          <h2 id="sec-support" data-i18n="supportTitle">☕ Support My Open-Source Work</h2>
+        </div>
+
+        <div class="support-card">
+          <p data-i18n="supportBody">
+            Every tool above is open-source, free, and maintained in my spare time with zero trackers. If muxbay or a Homey app saves you time, thank you for your support!
+          </p>
+          <div class="support-btns">
+            <a href="https://buymeacoffee.com/byackee" class="btn-coffee" target="_blank" rel="noopener">
+              <span data-i18n="coffeeBtn">☕ Buy Me a Coffee</span>
+            </a>
+            <a href="https://linktr.ee/byackee" class="btn-secondary" target="_blank" rel="noopener">
+              <span data-i18n="linktreeBtn">🔗 Linktree</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Anariel (@byackee)</span>
+      <span>·</span>
+      <a href="https://github.com/byackee/byackee.github.io" target="_blank" rel="noopener" data-i18n="sourceLink">Source</a>
+      <span>·</span>
+      <a href="https://byackee.github.io/muxbay/" target="_blank" rel="noopener">muxbay</a>
+    </footer>
+  </div>
+
+  <script src="app.js?v=1" defer></script>
+</body>
+</html>
