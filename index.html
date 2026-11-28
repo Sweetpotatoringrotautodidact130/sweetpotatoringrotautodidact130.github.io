@@ -1,289 +1,626 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="light dark" />
-  <script>try{var s=localStorage.getItem("color-scheme");if(s==="light"||s==="dark")document.querySelector('meta[name="color-scheme"]').content=s;}catch(_){}</script>
-  <title>Anariel (@byackee) — muxbay, Homey Pro Apps &amp; Open Source</title>
-  <meta name="description" content="Open-source project hub by Anariel (@byackee): muxbay multi-agent cockpit (npx muxbay@latest), Homey Pro SNMP & smart thermostat apps, Flutter AI Handbook, and support links." />
-  <meta name="author" content="Anariel (@byackee)" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="google-site-verification" content="tssCatWyGyWst-hEQanqKMArtcJTNwky98yiL_Hg1q0" />
-  <link rel="canonical" href="https://byackee.github.io/" />
-
-  <meta property="og:type" content="profile" />
-  <meta property="og:site_name" content="byackee" />
-  <meta property="og:title" content="Anariel (@byackee) — Open Source &amp; Smart Home Hub" />
-  <meta property="og:description" content="muxbay multi-agent cockpit, Homey Pro apps, Flutter AI &amp; community links." />
-  <meta property="og:url" content="https://byackee.github.io/" />
-  <meta property="og:image" content="https://byackee.github.io/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Anariel (@byackee) — Open Source Hub" />
-  <meta name="twitter:description" content="muxbay (npx muxbay@latest), Homey Pro apps, Flutter AI &amp; links." />
-  <meta name="twitter:image" content="https://byackee.github.io/og-image.png" />
-
-  <link rel="icon" href="https://avatars.githubusercontent.com/u/4707496?v=4" />
-  <link rel="stylesheet" href="style.css?v=2" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfilePage",
-        "@id": "https://byackee.github.io/#profile",
-        "url": "https://byackee.github.io/",
-        "mainEntity": {
-          "@type": "Person",
-          "name": "Anariel",
-          "alternateName": "byackee",
-          "url": "https://github.com/byackee",
-          "image": "https://avatars.githubusercontent.com/u/4707496?v=4",
-          "sameAs": [
-            "https://github.com/byackee",
-            "https://www.npmjs.com/~byackee",
-            "https://linktr.ee/byackee",
-            "https://buymeacoffee.com/byackee"
-          ]
-        }
-      },
-      {
-        "@type": "ItemList",
-        "name": "Featured Open-Source Projects by @byackee",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "muxbay", "url": "https://byackee.github.io/muxbay/" },
-          { "@type": "ListItem", "position": 2, "name": "Network Devices (Homey Pro)", "url": "https://homey.app/a/com.dataweavelabs.netdevices/" },
-          { "@type": "ListItem", "position": 3, "name": "Adaptive Thermostat (homey-vtherm)", "url": "https://github.com/byackee/homey-vtherm" },
-          { "@type": "ListItem", "position": 4, "name": "Power Estimator (homey-powerest)", "url": "https://github.com/byackee/homey-powerest" }
-        ]
-      }
-    ]
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eleven - Reverse Engineering for Windows with AI Agents</title>
+<meta name="description" content="eleven is agent-first reverse engineering for macOS, Windows and Linux. Any ACP agent reads, renames and patches binaries, Android apps and GPU kernels right next to you. Download for Windows and start exploring.">
+<meta name="keywords" content="acp, ai-agents, android, decompiler, disassembler, ghidra, hopper, macos, rea, reverse-engineering, eleven">
+<meta name="author" content="eleven">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eleven - Reverse Engineering for Windows with AI Agents">
+<meta property="og:description" content="Agent-first reverse engineering for macOS, Windows and Linux. Any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.">
+<meta property="og:url" content="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">
+<meta property="og:site_name" content="eleven">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="eleven - Reverse Engineering for Windows with AI Agents">
+<meta name="twitter:description" content="Download eleven for Windows and let an AI agent read, rename and patch binaries, Android apps and GPU kernels alongside you.">
+<meta name="theme-color" content="#5b3df5">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "eleven",
+  "operatingSystem": "Windows, macOS, Linux",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.",
+  "url": "https://github.com/Sweetpotatoringrotautodidact130/eleven/releases",
+  "downloadUrl": "https://github.com/Sweetpotatoringrotautodidact130/eleven/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "keywords": "acp, ai-agents, android, decompiler, disassembler, ghidra, hopper, macos, rea, reverse-engineering"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0 20px 60px;
+    background: #f5f7fb;
+    background-image: radial-gradient(circle at 10% 0%, #e7e9ff 0%, rgba(245,247,251,0) 55%),
+                      radial-gradient(circle at 95% 5%, #ffe9e2 0%, rgba(245,247,251,0) 45%);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #232636;
+    line-height: 1.7;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
   }
-  </script>
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .hero {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 48px 40px 40px;
+    margin-top: 40px;
+    box-shadow: 0 12px 34px rgba(35, 38, 54, 0.09), 0 2px 6px rgba(35, 38, 54, 0.04);
+    text-align: center;
+  }
+  h1 {
+    font-size: 2.35rem;
+    line-height: 1.22;
+    margin: 0 0 18px;
+    letter-spacing: -0.5px;
+    font-weight: 750;
+    color: #171a2b;
+  }
+  .hero p.lead {
+    font-size: 1.1rem;
+    color: #4c5269;
+    margin: 0 auto 30px;
+    max-width: 660px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #5b3df5 0%, #8a4bf0 45%, #f05a7e 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(91, 61, 245, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    border: none;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(91, 61, 245, 0.36);
+  }
+  .btn-note {
+    display: block;
+    margin-top: 14px;
+    font-size: 0.9rem;
+    color: #7a8095;
+  }
+  section.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 34px 36px;
+    margin-top: 26px;
+    box-shadow: 0 8px 24px rgba(35, 38, 54, 0.07), 0 1px 4px rgba(35, 38, 54, 0.04);
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin: 0 0 16px;
+    letter-spacing: -0.3px;
+    color: #171a2b;
+    font-weight: 720;
+  }
+  h3 {
+    font-size: 1.13rem;
+    margin: 26px 0 8px;
+    color: #2b2f45;
+    font-weight: 700;
+  }
+  p { margin: 0 0 16px; color: #414659; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #414659; }
+  ol.steps { counter-reset: none; padding-left: 0; list-style: none; }
+  ol.steps li {
+    position: relative;
+    padding: 14px 18px 14px 56px;
+    background: #f7f8fd;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #eceef8;
+  }
+  ol.steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 16px;
+    top: 15px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #5b3df5;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  ol.steps { counter-reset: step; }
+  .highlight {
+    background: #f7f8fd;
+    border-left: 4px solid #5b3df5;
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin: 22px 0;
+  }
+  .highlight p:last-child { margin-bottom: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  .tile {
+    background: #f7f8fd;
+    border: 1px solid #eceef8;
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .tile h3 { margin-top: 0; font-size: 1.02rem; }
+  .tile p { margin-bottom: 0; font-size: 0.96rem; }
+  .download-box {
+    text-align: center;
+    background: linear-gradient(160deg, #ffffff 0%, #f3f2ff 100%);
+  }
+  .download-box p { max-width: 620px; margin-left: auto; margin-right: auto; }
+  a.inline-link { color: #5b3df5; font-weight: 600; text-decoration: none; }
+  a.inline-link:hover { text-decoration: underline; }
+  .faq h3 { margin-top: 22px; }
+  .faq h3:first-of-type { margin-top: 4px; }
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 26px;
+  }
+  .pill {
+    font-size: 0.82rem;
+    background: #eef0fa;
+    color: #4a4f66;
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  @media (max-width: 640px) {
+    body { padding: 0 14px 40px; font-size: 16px; }
+    .hero { padding: 34px 22px 30px; margin-top: 22px; }
+    h1 { font-size: 1.65rem; }
+    section.card { padding: 26px 20px; }
+    .btn { display: block; padding: 16px 20px; }
+  }
+</style>
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+<div class="wrap">
 
-  <div class="shell">
-    <header class="utility-bar">
-      <div class="status-pill">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span>Open Source · Self-Hosted</span>
-      </div>
-      <div class="controls">
-        <button type="button" class="ctrl-btn" id="langToggle" aria-label="Switch language">
-          <span id="langLabel">FR</span>
-        </button>
-        <button type="button" class="ctrl-btn theme-btn" id="themeToggle" aria-label="Toggle color theme">
-          <span class="theme-opt theme-light-opt">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2m-15.07 7.07 1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-            <span class="sr-only">Switch to light mode</span>
-          </span>
-          <span class="theme-opt theme-dark-opt">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-            <span class="sr-only">Switch to dark mode</span>
-          </span>
-        </button>
-      </div>
-    </header>
-
-    <main>
-      <!-- Profile Hero -->
-      <section class="hero" aria-label="Profile">
-        <div class="avatar-ring">
-          <img
-            src="https://avatars.githubusercontent.com/u/4707496?v=4"
-            alt="Anariel (@byackee)"
-            width="96"
-            height="96"
-            fetchpriority="high"
-          />
-        </div>
-        <h1>Anariel</h1>
-        <p class="handle">@byackee</p>
-        <p class="bio" data-i18n="bio">
-          Builder · AI Agent Tooling (<strong>muxbay</strong>) &amp; Smart Home Apps (Homey Pro / MQTT)
-        </p>
-
-        <nav class="social-row" aria-label="Social and package links">
-          <a href="https://github.com/byackee" class="social-chip" target="_blank" rel="noopener">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.npmjs.com/~byackee" class="social-chip" target="_blank" rel="noopener">
-            📦 npm
-          </a>
-          <a href="https://buymeacoffee.com/byackee" class="social-chip accent" target="_blank" rel="noopener">
-            ☕ Buy Me a Coffee
-          </a>
-        </nav>
-      </section>
-
-      <!-- Featured Flagship: muxbay -->
-      <section class="group" aria-labelledby="sec-featured">
-        <div class="group-head">
-          <h2 id="sec-featured" data-i18n="featuredTitle">🚀 Featured Project</h2>
-          <span class="tag">MIT · v0.4.5</span>
-        </div>
-
-        <article class="featured-card">
-          <div class="feat-top">
-            <div class="feat-brand">
-              <span class="feat-icon" aria-hidden="true">&gt;_</span>
-              <div>
-                <h3>muxbay</h3>
-                <p data-i18n="muxbaySub">Multi-Agent Cockpit · Claude · Codex · Gemini (agy) · Pi</p>
-              </div>
-            </div>
-            <span class="live-badge" data-i18n="featuredBadge">Live</span>
-          </div>
-
-          <p class="feat-desc" data-i18n="muxbayDesc">
-            Manage parallel AI coding sessions in isolated Git worktrees &amp; persistent tmux from your browser or mobile PWA — with live timelines, PR creation, custom CLI profiles, and Web Push.
-          </p>
-
-          <button type="button" class="npx-copy" id="copyNpx" data-cmd="npx muxbay@latest" aria-label="Copy npx muxbay@latest">
-            <span class="prompt">$</span>
-            <code>npx muxbay@latest</code>
-            <span class="copy-state" id="copyState" data-i18n="copyIdle">Copy</span>
-          </button>
-
-          <div class="feat-links">
-            <a href="https://byackee.github.io/muxbay/" class="btn-primary" target="_blank" rel="noopener">
-              <span data-i18n="btnShowcase">🌐 Showcase &amp; Docs</span>
-            </a>
-            <a href="https://github.com/byackee/muxbay" class="btn-secondary" target="_blank" rel="noopener">
-              <span data-i18n="btnGithub">⭐ GitHub Repo</span>
-            </a>
-            <a href="https://www.npmjs.com/package/muxbay" class="btn-secondary" target="_blank" rel="noopener">
-              <span>📦 npm</span>
-            </a>
-          </div>
-        </article>
-      </section>
-
-      <!-- AI & Mobile Dev -->
-      <section class="group" aria-labelledby="sec-ai">
-        <div class="group-head">
-          <h2 id="sec-ai" data-i18n="aiTitle">🤖 AI &amp; Developer Tools</h2>
-        </div>
-
-        <div class="link-stack">
-          <a href="https://github.com/byackee/flutter-ai-book" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">📱</span>
-            <span class="lc-main">
-              <strong>Flutter AI Handbook</strong>
-              <span data-i18n="flutterDesc">Build AI-Powered Flutter Apps — complete developer handbook source code</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
-
-      <!-- Homey Pro & Smart Home -->
-      <section class="group" aria-labelledby="sec-homey">
-        <div class="group-head">
-          <h2 id="sec-homey" data-i18n="homeyTitle">🏠 Homey Pro &amp; Smart Home</h2>
-          <span class="tag">IoT · SNMP · MQTT</span>
-        </div>
-
-        <div class="link-grid">
-          <a href="https://homey.app/a/com.dataweavelabs.netdevices/" class="link-card is-highlight" target="_blank" rel="noopener">
-            <span class="lc-icon">🔌</span>
-            <span class="lc-main">
-              <strong>Network Devices (SNMP)</strong>
-              <span data-i18n="netdevDesc">Monitor UPS, NAS &amp; switch ports on Homey App Store</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://github.com/byackee/homey-vtherm" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">🌡️</span>
-            <span class="lc-main">
-              <strong>Adaptive Thermostat</strong>
-              <span data-i18n="vthermDesc">Proportional Versatile Thermostat algorithms for Homey Pro</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://github.com/byackee/homey-powerest" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">⚡</span>
-            <span class="lc-main">
-              <strong>Power Estimator</strong>
-              <span data-i18n="powerestDesc">Virtual power &amp; energy estimation from PowerCalc profiles</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://github.com/byackee/homey-netprinter" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">🖨️</span>
-            <span class="lc-main">
-              <strong>Network Printer SNMP</strong>
-              <span data-i18n="printerDesc">Ink, toner &amp; printer status driver for every brand</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://github.com/byackee/homey-scrypted" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">📷</span>
-            <span class="lc-main">
-              <strong>Scrypted Cameras</strong>
-              <span data-i18n="scryptedDesc">Bring Scrypted live video, snapshots &amp; object detection to Homey</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a href="https://github.com/byackee/Presearch_API_to_MQTT" class="link-card" target="_blank" rel="noopener">
-            <span class="lc-icon">📡</span>
-            <span class="lc-main">
-              <strong>Node APIs → MQTT</strong>
-              <span data-i18n="mqttDesc">Presearch &amp; Flux node telemetry bridges with Home Assistant discovery</span>
-            </span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
-
-      <!-- Support -->
-      <section class="group" aria-labelledby="sec-support">
-        <div class="group-head">
-          <h2 id="sec-support" data-i18n="supportTitle">☕ Support My Open-Source Work</h2>
-        </div>
-
-        <div class="support-card">
-          <p data-i18n="supportBody">
-            Every tool above is open-source, free, and maintained in my spare time with zero trackers. If muxbay or a Homey app saves you time, thank you for your support!
-          </p>
-          <div class="support-btns">
-            <a href="https://buymeacoffee.com/byackee" class="btn-coffee" target="_blank" rel="noopener">
-              <span data-i18n="coffeeBtn">☕ Buy Me a Coffee</span>
-            </a>
-            <a href="https://github.com/byackee" class="btn-secondary" target="_blank" rel="noopener">
-              <span>⭐ GitHub</span>
-            </a>
-          </div>
-          <button type="button" class="wallet-copy" id="copyWallet" data-cmd="0x7f57f6ad25c501deb2fcaca863264f593efe31d8" aria-label="Copy EVM wallet address">
-            <span class="wallet-net">💎 EVM (ETH · Base · Polygon · Arbitrum · BNB)</span>
-            <code>0x7f57f6ad25c501deb2fcaca863264f593efe31d8</code>
-            <span class="copy-state" id="walletCopyState" data-i18n="copyIdle">Copy</span>
-          </button>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>Anariel (@byackee)</span>
-      <span>·</span>
-      <a href="https://github.com/byackee/byackee.github.io" target="_blank" rel="noopener" data-i18n="sourceLink">Source</a>
-      <span>·</span>
-      <a href="https://byackee.github.io/muxbay/" target="_blank" rel="noopener">muxbay</a>
-    </footer>
+  <div class="hero">
+    <h1>🔍 eleven - Reverse Engineer Anything With an AI Agent</h1>
+    <p class="lead">eleven puts an AI agent next to you while you open, rename and patch real software. It reads binaries, Android apps and GPU kernels, then explains and edits them in plain language. Windows, macOS and Linux are all supported.</p>
+    <a class="btn" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">Download eleven for Windows</a>
+    <span class="btn-note">Visit this link to download the application.</span>
+    <div class="pill-row">
+      <span class="pill">ACP agents</span>
+      <span class="pill">Disassembler</span>
+      <span class="pill">Decompiler</span>
+      <span class="pill">Android</span>
+      <span class="pill">Ghidra</span>
+      <span class="pill">Hopper</span>
+    </div>
   </div>
 
-  <script src="app.js?v=2" defer></script>
+  <section class="card">
+    <h2>🚀 Getting Started on Windows</h2>
+    <p>You do not need to know how to program to get eleven running. The whole process is a download, a folder and a double-click. Follow the steps below in order and you will be up and running in a few minutes.</p>
+    <ol class="steps">
+      <li><strong>Open the download page.</strong> Click the big download button at the top of this page, or the one in the download section further down. Both go to the same official releases page.</li>
+      <li><strong>Pick the newest release.</strong> The releases page lists entries with dates next to them. The one at the very top is the newest, and that is the one you want.</li>
+      <li><strong>Save the file to your computer.</strong> Choose a place you will remember, such as your Downloads folder. Wait for the progress bar to finish before you continue.</li>
+      <li><strong>Open your Downloads folder.</strong> You can reach it from the folder icon on your taskbar, or by pressing the Windows key and typing "Downloads".</li>
+      <li><strong>Start eleven.</strong> Double-click the file you just downloaded. If Windows asks for permission to run it, click the option that allows it and the application window will appear.</li>
+    </ol>
+    <div class="highlight">
+      <p><strong>Take your time on step two.</strong> The releases page can have older entries listed underneath the newest one. Starting with the top entry means you get the latest fixes and the smoothest experience.</p>
+    </div>
+  </section>
+
+  <section class="card download-box" id="download">
+    <h2>⬇️ Download eleven</h2>
+    <p>Everything you need lives on one page. Visit this link to download the application, then follow the five steps above. There is nothing to sign up for and nothing to configure before you start.</p>
+    <a class="btn" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">Go to the Download Page</a>
+    <span class="btn-note">Visit this link to download the application.</span>
+  </section>
+
+  <section class="card">
+    <h2>🧠 What eleven Actually Does</h2>
+    <p>Most reverse engineering tools assume you already know what you are looking at. They fill your screen with hexadecimal numbers, assembly instructions and unnamed functions, then leave you to figure out the rest alone. eleven flips that around. It brings an AI agent into the same workspace, so the agent can read the same file you are looking at, describe what it sees in normal language, and make changes when you ask for them.</p>
+    <p>The agent is what the industry calls an ACP agent, which simply means a helper program that follows a shared standard for talking to your tools. Because eleven speaks that same standard, the agent is not locked into one brand. It can sit beside your disassembler, look at a decompiled function, and help you rename it, label it or patch it without you learning a new command language first.</p>
+    <div class="grid">
+      <div class="tile">
+        <h3>📖 Read files</h3>
+        <p>Open a program, an Android app package or a compiled GPU kernel and have the agent summarise what it contains.</p>
+      </div>
+      <div class="tile">
+        <h3>🏷️ Rename things</h3>
+        <p>Unnamed functions and variables get sensible names, so the file becomes readable instead of a wall of labels like FUN_00401a20.</p>
+      </div>
+      <div class="tile">
+        <h3>🩹 Patch behaviour</h3>
+        <p>Ask for a small change and the agent edits the file while you watch, keeping a record of what was changed and why.</p>
+      </div>
+      <div class="tile">
+        <h3>🖥️ Any desktop</h3>
+        <p>The same workflow runs on Windows, on macOS and on Linux, so notes and habits carry over between machines.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🧩 Who eleven Is For</h2>
+    <p>eleven is built for people who need to understand software they did not write. That includes security researchers checking a suspicious download, students learning how compiled code maps back to source, developers recovering lost source from an old build, and engineers inspecting Android apps or graphics kernels to see why something behaves a certain way.</p>
+    <p>You do not have to be an expert to begin. If you can open a file and type a question, you can start with eleven. The agent handles the parts that usually require years of practice, and it explains its reasoning as it goes, which makes the tool unusually good for learning.</p>
+    <h3>Everyday examples</h3>
+    <ul>
+      <li>You have an Android app package and want to know which permissions it really uses and where.</li>
+      <li>You have an old executable with no documentation and need a readable list of its functions.</li>
+      <li>You are tuning a GPU kernel and want to compare two compiled versions side by side.</li>
+      <li>You are following along with a tutorial and want the agent to point at the exact part of the file being discussed.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🔧 Works With the Tools You Already Use</h2>
+    <p>eleven does not ask you to throw away your existing setup. It sits alongside the disassemblers and decompilers that reverse engineers already trust, including Ghidra and Hopper, and it uses the open ACP standard so agents from different providers can plug in. If you already have a workspace you like, eleven becomes the assistant inside it rather than a replacement for it.</p>
+    <p>The tool handles ordinary compiled programs, Android app packages and GPU kernel code. Because the agent is reading the same files you are, there is no separate import step and no second copy of your work to keep in sync. What you rename in one place stays renamed.</p>
+  </section>
+
+  <section class="card faq">
+    <h2>❓ Common Questions</h2>
+    <h3>Do I need to know how to code?</h3>
+    <p>No. The agent does the heavy lifting and explains each step in plain language. Basic comfort with opening files and folders on Windows is enough to start.</p>
+    <h3>Where do I get it?</h3>
+    <p>Visit this link to download the application: <a class="inline-link" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">the eleven releases page</a>. The newest release is always at the top.</p>
+    <h3>Does it work outside Windows?</h3>
+    <p>Yes. eleven runs on Windows, macOS and Linux. This page walks through Windows because that is the most common starting point, but the workflow is the same everywhere.</p>
+    <h3>What is an ACP agent?</h3>
+    <p>ACP is a shared way for AI helpers to talk to developer tools. Any agent that follows that standard can read, rename and patch<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eleven - Reverse Engineering for Windows with AI Agents</title>
+<meta name="description" content="eleven is agent-first reverse engineering for macOS, Windows and Linux. Any ACP agent reads, renames and patches binaries, Android apps and GPU kernels right next to you. Download for Windows and start in minutes.">
+<meta name="keywords" content="acp, ai-agents, android, decompiler, disassembler, ghidra, hopper, macos, rea, reverse-engineering, eleven">
+<meta name="author" content="eleven">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eleven - Reverse Engineering for Windows with AI Agents">
+<meta property="og:description" content="Agent-first reverse engineering for macOS, Windows and Linux. Any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.">
+<meta property="og:url" content="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">
+<meta property="og:site_name" content="eleven">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="eleven - Reverse Engineering for Windows with AI Agents">
+<meta name="twitter:description" content="Download eleven for Windows and let an AI agent read, rename and patch binaries, Android apps and GPU kernels alongside you.">
+<meta name="theme-color" content="#5b3df5">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "eleven",
+  "operatingSystem": "Windows, macOS, Linux",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.",
+  "url": "https://github.com/Sweetpotatoringrotautodidact130/eleven/releases",
+  "downloadUrl": "https://github.com/Sweetpotatoringrotautodidact130/eleven/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "keywords": "acp, ai-agents, android, decompiler, disassembler, ghidra, hopper, macos, rea, reverse-engineering"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0 20px 60px;
+    background: #f5f7fb;
+    background-image: radial-gradient(circle at 10% 0%, #e7e9ff 0%, rgba(245,247,251,0) 55%),
+                      radial-gradient(circle at 95% 5%, #ffe9e2 0%, rgba(245,247,251,0) 45%);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #232636;
+    line-height: 1.7;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .hero {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 48px 40px 40px;
+    margin-top: 40px;
+    box-shadow: 0 12px 34px rgba(35, 38, 54, 0.09), 0 2px 6px rgba(35, 38, 54, 0.04);
+    text-align: center;
+  }
+  h1 {
+    font-size: 2.35rem;
+    line-height: 1.22;
+    margin: 0 0 18px;
+    letter-spacing: -0.5px;
+    font-weight: 750;
+    color: #171a2b;
+  }
+  .hero p.lead {
+    font-size: 1.1rem;
+    color: #4c5269;
+    margin: 0 auto 30px;
+    max-width: 660px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #5b3df5 0%, #8a4bf0 45%, #f05a7e 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(91, 61, 245, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    border: none;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(91, 61, 245, 0.36);
+  }
+  .btn-note {
+    display: block;
+    margin-top: 14px;
+    font-size: 0.9rem;
+    color: #7a8095;
+  }
+  section.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 34px 36px;
+    margin-top: 26px;
+    box-shadow: 0 8px 24px rgba(35, 38, 54, 0.07), 0 1px 4px rgba(35, 38, 54, 0.04);
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin: 0 0 16px;
+    letter-spacing: -0.3px;
+    color: #171a2b;
+    font-weight: 720;
+  }
+  h3 {
+    font-size: 1.13rem;
+    margin: 26px 0 8px;
+    color: #2b2f45;
+    font-weight: 700;
+  }
+  p { margin: 0 0 16px; color: #414659; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #414659; }
+  ol.steps { counter-reset: step; padding-left: 0; list-style: none; }
+  ol.steps li {
+    position: relative;
+    padding: 14px 18px 14px 56px;
+    background: #f7f8fd;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #eceef8;
+  }
+  ol.steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 16px;
+    top: 15px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #5b3df5;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .highlight {
+    background: #f7f8fd;
+    border-left: 4px solid #5b3df5;
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin: 22px 0;
+  }
+  .highlight p:last-child { margin-bottom: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  .tile {
+    background: #f7f8fd;
+    border: 1px solid #eceef8;
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .tile h3 { margin-top: 0; font-size: 1.02rem; }
+  .tile p { margin-bottom: 0; font-size: 0.96rem; }
+  .download-box {
+    text-align: center;
+    background: linear-gradient(160deg, #ffffff 0%, #f3f2ff 100%);
+  }
+  .download-box p { max-width: 620px; margin-left: auto; margin-right: auto; }
+  a.inline-link { color: #5b3df5; font-weight: 600; text-decoration: none; }
+  a.inline-link:hover { text-decoration: underline; }
+  .faq h3:first-of-type { margin-top: 4px; }
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 26px;
+  }
+  .pill {
+    font-size: 0.82rem;
+    background: #eef0fa;
+    color: #4a4f66;
+    padding: 6px 13px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  @media (max-width: 640px) {
+    body { padding: 0 14px 40px; font-size: 16px; }
+    .hero { padding: 34px 22px 30px; margin-top: 22px; }
+    h1 { font-size: 1.65rem; }
+    section.card { padding: 26px 20px; }
+    .btn { display: block; padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>🔍 eleven - Reverse Engineer Anything With an AI Agent</h1>
+    <p class="lead">eleven puts an AI agent next to you while you open, rename and patch real software. It reads binaries, Android apps and GPU kernels, then explains and edits them in plain language. Windows, macOS and Linux are all supported.</p>
+    <a class="btn" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">Download eleven for Windows</a>
+    <span class="btn-note">Visit this link to download the application.</span>
+    <div class="pill-row">
+      <span class="pill">ACP agents</span>
+      <span class="pill">Disassembler</span>
+      <span class="pill">Decompiler</span>
+      <span class="pill">Android</span>
+      <span class="pill">Ghidra</span>
+      <span class="pill">Hopper</span>
+    </div>
+  </div>
+
+  <section class="card">
+    <h2>🚀 Getting Started on Windows</h2>
+    <p>You do not need to know how to program to get eleven running. The whole process is a download, a folder and a double-click. Follow the steps below in order and you will be up and running in a few minutes.</p>
+    <ol class="steps">
+      <li><strong>Open the download page.</strong> Click the big download button at the top of this page, or the one in the download section further down. Both go to the same official releases page.</li>
+      <li><strong>Pick the newest release.</strong> The releases page lists entries with dates next to them. The one at the very top is the newest, and that is the one you want.</li>
+      <li><strong>Save the file to your computer.</strong> Choose a place you will remember, such as your Downloads folder. Wait for the progress bar to finish before you continue.</li>
+      <li><strong>Open your Downloads folder.</strong> You can reach it from the folder icon on your taskbar, or by pressing the Windows key and typing "Downloads".</li>
+      <li><strong>Start eleven.</strong> Double-click the file you just downloaded. If Windows asks for permission to run it, choose the option that allows it and the application window will appear.</li>
+    </ol>
+    <div class="highlight">
+      <p><strong>Take your time on step two.</strong> The releases page can have older entries listed underneath the newest one. Starting with the top entry means you get the latest fixes and the smoothest experience.</p>
+    </div>
+  </section>
+
+  <section class="card download-box" id="download">
+    <h2>⬇️ Download eleven</h2>
+    <p>Everything you need lives on one page. Visit this link to download the application, then follow the five steps above. There is nothing to sign up for and nothing to configure before you start.</p>
+    <a class="btn" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">Go to the Download Page</a>
+    <span class="btn-note">Visit this link to download the application.</span>
+  </section>
+
+  <section class="card">
+    <h2>🧠 What eleven Actually Does</h2>
+    <p>Most reverse engineering tools assume you already know what you are looking at. They fill your screen with hexadecimal numbers, assembly instructions and unnamed functions, then leave you to figure out the rest alone. eleven flips that around. It brings an AI agent into the same workspace, so the agent can read the same file you are looking at, describe what it sees in normal language, and make changes when you ask for them.</p>
+    <p>The agent is what the industry calls an ACP agent, which simply means a helper program that follows a shared standard for talking to your tools. Because eleven speaks that same standard, the agent is not locked into one brand. It can sit beside your disassembler, look at a decompiled function, and help you rename it, label it or patch it without you learning a new command language first.</p>
+    <div class="grid">
+      <div class="tile">
+        <h3>📖 Read files</h3>
+        <p>Open a program, an Android app package or a compiled GPU kernel and have the agent summarise what it contains.</p>
+      </div>
+      <div class="tile">
+        <h3>🏷️ Rename things</h3>
+        <p>Unnamed functions and variables get sensible names, so the file becomes readable instead of a wall of labels like FUN_00401a20.</p>
+      </div>
+      <div class="tile">
+        <h3>🩹 Patch behaviour</h3>
+        <p>Ask for a small change and the agent edits the file while you watch, keeping a record of what was changed and why.</p>
+      </div>
+      <div class="tile">
+        <h3>🖥️ Any desktop</h3>
+        <p>The same workflow runs on Windows, on macOS and on Linux, so your notes and habits carry over between machines.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🧩 Who eleven Is For</h2>
+    <p>eleven is built for people who need to understand software they did not write. That includes security researchers checking a suspicious download, students learning how compiled code maps back to source, developers recovering lost source from an old build, and engineers inspecting Android apps or graphics kernels to see why something behaves a certain way.</p>
+    <p>You do not have to be an expert to begin. If you can open a file and type a question, you can start with eleven. The agent handles the parts that usually require years of practice, and it explains its reasoning as it goes, which makes the tool unusually good for learning.</p>
+    <h3>Everyday examples</h3>
+    <ul>
+      <li>You have an Android app package and want to know which permissions it really uses and where.</li>
+      <li>You have an old executable with no documentation and need a readable list of its functions.</li>
+      <li>You are tuning a GPU kernel and want to compare two compiled versions side by side.</li>
+      <li>You are following along with a tutorial and want the agent to point at the exact part of the file being discussed.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🔧 Works With the Tools You Already Use</h2>
+    <p>eleven does not ask you to throw away your existing setup. It sits alongside the disassemblers and decompilers that reverse engineers already trust, including Ghidra and Hopper, and it uses the open ACP standard so agents from different providers can plug in. If you already have a workspace you like, eleven becomes the assistant inside it rather than a replacement for it.</p>
+    <p>The tool handles ordinary compiled programs, Android app packages and GPU kernel code. Because the agent is reading the same files you are, there is no separate import step and no second copy of your work to keep in sync. What you rename in one place stays renamed.</p>
+  </section>
+
+  <section class="card">
+    <h2>🛡️ A Calm, Careful Workspace</h2>
+    <p>Working on software you did not write is delicate work, and eleven is built with that in mind. Changes are made openly rather than silently, so you can see every rename and every patch as it happens and undo anything that does not look right. You stay in charge of the file the whole time, and the agent works with your permission rather than around it.</p>
+    <p>Because the agent is conversational, you can also ask it to explain something before touching it. That makes eleven a good place to learn: you can explore a file, ask questions about a function you do not recognise, and only then decide whether to change anything.</p>
+  </section>
+
+  <section class="card">
+    <h2>💡 Tips for a Smooth First Session</h2>
+    <ul>
+      <li><strong>Start with something small.</strong> A tiny utility program is much easier to explore than a large application, and you will see results faster.</li>
+      <li><strong>Ask plain questions.</strong> Phrases like "what does this function do" or "give this a clearer name" work perfectly well.</li>
+      <li><strong>Keep your download folder tidy.</strong> If you cannot find the file you just saved, search your computer for the name shown on the releases page.</li>
+      <li><strong>Check back for newer releases.</strong> The page at the top of this site is where updates appear, so bookmark it.</li>
+      <li><strong>Read the release notes.</strong> They are usually a short list of what changed, written in ordinary language.</li>
+    </ul>
+  </section>
+
+  <section class="card faq">
+    <h2>❓ Common Questions</h2>
+    <h3>Do I need to know how to code?</h3>
+    <p>No. The agent does the heavy lifting and explains each step in plain language. Basic comfort with opening files and folders on Windows is enough to start.</p>
+    <h3>Where do I get it?</h3>
+    <p>Visit this link to download the application: <a class="inline-link" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">the eleven releases page</a>. The newest release is always at the top.</p>
+    <h3>Does it work outside Windows?</h3>
+    <p>Yes. eleven runs on Windows, macOS and Linux. This page walks through Windows because that is the most common starting point, but the workflow is the same everywhere.</p>
+    <h3>What is an ACP agent?</h3>
+    <p>ACP is a shared way for AI helpers to talk to developer tools. Any agent that follows that standard can read, rename and patch files inside eleven, which means you are free to use the agent you prefer.</p>
+    <h3>What kinds of files can I open?</h3>
+    <p>Compiled desktop programs, Android app packages and GPU kernel code are the main ones. The agent reads each of them and describes what it finds.</p>
+    <h3>What if nothing happens when I double-click?</h3>
+    <p>Go back to the releases page, make sure the download finished completely, and try again. A file that stopped partway through will not start.</p>
+    <h3>Is there a cost?</h3>
+    <p>eleven is distributed through its public releases page. Check that page for the current terms attached to the release you download.</p>
+  </section>
+
+  <section class="card download-box">
+    <h2>🎯 Ready to Begin</h2>
+    <p>The fastest path is the one at the top of this page. Visit this link to download the application, pick the newest release, save it, and double-click it. The agent takes over from there.</p>
+    <a class="btn" href="https://github.com/Sweetpotatoringrotautodidact130/eleven/releases">Download eleven Now</a>
+    <span class="btn-note">Visit this link to download the application.</span>
+  </section>
+
+</div>
 </body>
 </html>
