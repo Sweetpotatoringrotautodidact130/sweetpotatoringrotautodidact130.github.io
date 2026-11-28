@@ -526,6 +526,50 @@ body {
   gap: 0.6rem;
 }
 
+.wallet-copy {
+  width: 100%;
+  margin-top: 0.85rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.78rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.wallet-copy .wallet-net {
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.wallet-copy code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.wallet-copy .copy-state {
+  margin-left: auto;
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.wallet-copy:hover {
+  border-color: color-mix(in oklch, var(--amber) 55%, var(--border));
+  box-shadow: var(--shadow);
+}
+
+.wallet-copy:active {
+  scale: 0.99;
+}
+
 footer {
   margin-top: 2.25rem;
   padding-top: 1.25rem;

@@ -27,7 +27,7 @@
   <meta name="twitter:image" content="https://byackee.github.io/og-image.png" />
 
   <link rel="icon" href="https://avatars.githubusercontent.com/u/4707496?v=4" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=2" />
 
   <script type="application/ld+json">
   {
@@ -119,9 +119,6 @@
           </a>
           <a href="https://buymeacoffee.com/byackee" class="social-chip accent" target="_blank" rel="noopener">
             ☕ Buy Me a Coffee
-          </a>
-          <a href="https://linktr.ee/byackee" class="social-chip" target="_blank" rel="noopener">
-            🔗 Linktree
           </a>
         </nav>
       </section>
@@ -265,10 +262,15 @@
             <a href="https://buymeacoffee.com/byackee" class="btn-coffee" target="_blank" rel="noopener">
               <span data-i18n="coffeeBtn">☕ Buy Me a Coffee</span>
             </a>
-            <a href="https://linktr.ee/byackee" class="btn-secondary" target="_blank" rel="noopener">
-              <span data-i18n="linktreeBtn">🔗 Linktree</span>
+            <a href="https://github.com/byackee" class="btn-secondary" target="_blank" rel="noopener">
+              <span>⭐ GitHub</span>
             </a>
           </div>
+          <button type="button" class="wallet-copy" id="copyWallet" data-cmd="0x7f57f6ad25c501deb2fcaca863264f593efe31d8" aria-label="Copy EVM wallet address">
+            <span class="wallet-net">💎 EVM (ETH · Base · Polygon · Arbitrum · BNB)</span>
+            <code>0x7f57f6ad25c501deb2fcaca863264f593efe31d8</code>
+            <span class="copy-state" id="walletCopyState" data-i18n="copyIdle">Copy</span>
+          </button>
         </div>
       </section>
     </main>
@@ -282,6 +284,6 @@
     </footer>
   </div>
 
-  <script src="app.js?v=1" defer></script>
+  <script src="app.js?v=2" defer></script>
 </body>
 </html>

@@ -135,18 +135,22 @@
     });
   }
 
-  if (copyBtn && copyState) {
+  function wireCopy(btn, stateEl) {
+    if (!btn || !stateEl) return;
     var timer = null;
-    copyBtn.addEventListener('click', function () {
-      var cmd = copyBtn.getAttribute('data-cmd') || 'npx muxbay@latest';
+    btn.addEventListener('click', function () {
+      var cmd = btn.getAttribute('data-cmd') || '';
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(cmd).catch(function () {});
       }
-      copyState.textContent = COPY[currentLang].copyDone;
+      stateEl.textContent = COPY[currentLang].copyDone;
       clearTimeout(timer);
       timer = setTimeout(function () {
-        copyState.textContent = COPY[currentLang].copyIdle;
+        stateEl.textContent = COPY[currentLang].copyIdle;
       }, 1800);
     });
   }
+
+  wireCopy(copyBtn, copyState);
+  wireCopy(document.getElementById('copyWallet'), document.getElementById('walletCopyState'));
 })();
